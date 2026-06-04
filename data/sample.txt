@@ -1,0 +1,7 @@
+RAG stands for Retrieval Augmented Generation.
+
+Embeddings convert text into vectors.
+
+Vector databases store embeddings for semantic search.
+
+FAISS is commonly used for similarity search.
